@@ -1,0 +1,22 @@
+INSTRUÇÕES DE USO
+
+1. Abra o projeto em uma IDE, como Eclipse, IntelliJ ou VS Code.
+2. Execute a classe MainManual para testar a versão sem estruturas prontas.
+3. Execute a classe MainRefatorado para testar a versão com LinkedList.
+4. O programa abrirá um menu no console.
+5. Digite o número da opção desejada e pressione ENTER.
+
+Exemplo de uso:
+
+1 - Acessar nova página
+Título: Google
+URL: https://www.google.com
+
+1 - Acessar nova página
+Título: YouTube
+URL: https://www.youtube.com
+
+2 - Voltar página
+3 - Avançar página
+4 - Visualizar histórico completo
+5 - Remover uma página informando a posição mostrada no histórico
